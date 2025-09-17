@@ -1,0 +1,4 @@
+## IDF Component Manager Manifest File
+version: "1.0.0"
+dependencies:
+  idf: ">=4.1"

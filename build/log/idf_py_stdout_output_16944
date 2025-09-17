@@ -1,0 +1,1962 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\User\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\User\project-esp32-weather\esp32_weather\build\esp32_weather.elf C:\Users\User\project-esp32-weather\esp32_weather\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\User\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM4'
+�"%=5
+[0;32mI (41) boot.eets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Sep 17 2025 14:14:50[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef14h (126740) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef3c vaddr=3ffb0000 size=010dch (  4316) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a73bch (684988) map[0m
+[0;32mI (369) esp_image: segment 3: paddr=000d73e4 vaddr=3ffb10dc size=02e50h ( 11856) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=000da23c vaddr=40080000 size=17e0ch ( 97804) load[0m
+[0;32mI (412) esp_image: segment 5: paddr=000f2050 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (424) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (424) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: Pro cpu start user code[0m
+[0;32mI (443) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (443) app_init: Application information:[0m
+[0;32mI (443) app_init: Project name:     esp32_weather[0m
+[0;32mI (448) app_init: App version:      1[0m
+[0;32mI (451) app_init: Compile time:     Sep 17 2025 14:14:22[0m
+[0;32mI (456) app_init: ELF file SHA256:  675c2a2ae...[0m
+[0;32mI (460) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (464) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (468) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (472) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (476) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (482) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (487) heap_init: At 3FFB85F0 len 00027A10 (158 KiB): DRAM[0m
+[0;32mI (493) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (498) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (503) heap_init: At 40097E0C len 000081F4 (32 KiB): IRAM[0m
+[0;32mI (510) spi_flash: detected chip: generic[0m
+[0;32mI (512) spi_flash: flash io: dio[0m
+[0;33mW (515) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (529) main_task: Started on CPU0[0m
+[0;32mI (539) main_task: Calling app_main()[0m
+[0;32mI (559) WEATHER_STATION: ESP_WIFI_MODE_STA[0m
+[0;32mI (579) wifi:wifi driver task: 3ffc04c0, prio:23, stack:6656, core=0[0m
+[0;32mI (589) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (589) wifi:wifi certification version: v7.0[0m
+[0;32mI (589) wifi:config NVS flash: enabled[0m
+[0;32mI (589) wifi:config nano formatting: disabled[0m
+[0;32mI (589) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (599) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (599) wifi:Init management short buffer num: 32[0m
+[0;32mI (609) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (609) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (619) wifi:Init static rx buffer num: 10[0m
+[0;32mI (619) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (619) wifi_init: rx ba win: 6[0m
+[0;32mI (629) wifi_init: accept mbox: 6[0m
+[0;32mI (629) wifi_init: tcpip mbox: 32[0m
+[0;32mI (629) wifi_init: udp mbox: 6[0m
+[0;32mI (639) wifi_init: tcp mbox: 6[0m
+[0;32mI (639) wifi_init: tcp tx win: 5760[0m
+[0;32mI (639) wifi_init: tcp rx win: 5760[0m
+[0;32mI (639) wifi_init: tcp mss: 1440[0m
+[0;32mI (649) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (649) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (659) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (659) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (739) wifi:mode : sta (94:b5:55:f3:05:80)[0m
+[0;32mI (739) wifi:enable tsf[0m
+[0;32mI (739) WEATHER_STATION: wifi_init_sta finished.[0m
+[0;32mI (789) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (789) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1789) wifi:state: auth -> init (0x200)[0m
+[0;32mI (1799) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1799) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (1799) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (4219) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (4219) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (4219) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4229) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4239) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4249) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (4289) wifi:connected with Pornet, aid = 2, channel 6, BW20, bssid = fa:bf:fb:6c:59:61[0m
+[0;32mI (4289) wifi:security: WPA2-PSK, phy: bgn, rssi: -46[0m
+[0;32mI (4299) wifi:pm start, type: 1[0m
+
+[0;32mI (4299) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (4369) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (5599) esp_netif_handlers: sta ip: 172.20.10.6, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (5599) WEATHER_STATION: got ip:172.20.10.6[0m
+[0;32mI (5599) WEATHER_STATION: Connected to WiFi SSID:Pornet[0m
+[0;32mI (5599) DHT: DHT sensor initialized on GPIO 4[0m
+[0;32mI (5609) main_task: Returned from app_main()[0m
+[1;31mE (15619) DHT: Timeout waiting for sensor response (low)[0m
+[0;32mI (16149) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (16149) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (16149) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (16179) wifi:<ba-add>idx:0 (ifx:0, fa:bf:fb:6c:59:61), tid:0, ssn:2, winSize:64[0m
+[0;32mI (16469) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (26489) DHT: Timeout waiting for bit 30 end[0m
+[0;32mI (27009) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (27009) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (27009) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (27439) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (37459) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (37979) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (37979) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (37979) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (38269) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (48299) DHT: Timeout waiting for bit 23 pulse finish[0m
+[0;32mI (48819) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (48819) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (48819) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (49119) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (59149) DHT: Timeout waiting for bit 15 end[0m
+[0;32mI (59669) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (59669) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (59669) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (60079) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (70099) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (70099) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (70099) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (70429) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (80449) DHT: Timeout waiting for bit 10 end[0m
+[0;32mI (80969) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (80969) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (80969) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (81169) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (91199) DHT: Timeout waiting for bit 36 end[0m
+[1;31mE (91719) DHT: Timeout waiting for bit 8 end[0m
+[0;32mI (92239) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (92239) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (92239) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (92439) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (102469) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (102469) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (102469) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (102709) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (112729) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (113249) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (113249) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (113249) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (113659) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (123679) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (124199) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (124199) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (124199) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (124499) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (134529) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (135049) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (135049) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (135049) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (135359) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (145389) DHT: Timeout waiting for bit 39 pulse finish[0m
+[1;31mE (145909) DHT: Timeout waiting for bit 38 pulse finish[0m
+[0;32mI (146429) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (146429) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (146429) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (146709) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (156739) DHT: Timeout waiting for bit 28 pulse finish[0m
+[0;32mI (157259) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (157259) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (157259) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (157569) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (167589) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (167589) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (167589) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (167809) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (177829) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (177829) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (177829) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (178099) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (188119) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (188119) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (188119) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (188369) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (198389) DHT: Read from DHT: Humidity: 61.0%, Temperature: 25.0°C[0m
+[0;32mI (198389) WEATHER_STATION: Humidity: 61.0%, Temp: 25.0C[0m
+[0;32mI (198389) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":61}[0m
+[0;32mI (198629) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (208649) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (208649) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (208649) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (208879) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (218909) DHT: Timeout waiting for bit 5 pulse finish[0m
+[0;32mI (219429) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (219429) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (219429) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (219619) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (229649) DHT: Timeout waiting for bit 12 end[0m
+[0;32mI (230169) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (230169) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (230169) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (230379) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (240399) DHT: Timeout waiting for bit 37 pulse finish[0m
+[1;31mE (240919) DHT: Timeout waiting for bit 30 pulse finish[0m
+[0;32mI (241439) DHT: Read from DHT: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (241439) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (241439) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[0;32mI (241639) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (251669) DHT: Timeout waiting for bit 34 pulse finish[0m
+[0;32mI (252189) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (252189) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (252189) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (252389) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (262419) DHT: Timeout waiting for bit 30 pulse finish[0m
+[0;32mI (262939) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (262939) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (262939) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (263759) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (273779) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (273779) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (273779) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (274099) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (284119) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (284119) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (284119) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (284339) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (294369) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (294369) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (294369) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (294689) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (304719) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (305239) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (305239) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (305239) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (305569) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (315599) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (315599) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (315599) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (315989) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (326009) DHT: Timeout waiting for bit 18 pulse finish[0m
+[0;32mI (326529) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (326529) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (326529) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (326849) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (336879) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (337399) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (337399) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (337399) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (337669) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (347689) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (347689) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (347689) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (347929) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (357959) DHT: Timeout waiting for bit 28 pulse finish[0m
+[0;32mI (358479) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (358479) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (358479) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (358689) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (368709) DHT: Timeout waiting for bit 37 pulse finish[0m
+[1;31mE (369229) DHT: Timeout waiting for bit 29 pulse finish[0m
+[0;32mI (369749) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (369749) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (369749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (370069) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (380089) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (380609) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (380609) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (380609) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (380919) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (390929) DHT: Timeout waiting for bit 2 end[0m
+[0;32mI (391459) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (391459) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (391459) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (391659) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (401689) DHT: Timeout waiting for bit 26 pulse finish[0m
+[0;32mI (402209) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (402209) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (402209) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (402619) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (412639) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (412639) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (412639) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (412859) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (422889) DHT: Timeout waiting for bit 39 pulse finish[0m
+[1;31mE (423409) DHT: Timeout waiting for bit 19 end[0m
+[0;32mI (423929) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (423929) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (423929) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (424119) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (434149) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (434149) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (434149) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (434469) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (444489) DHT: Timeout waiting for bit 12 end[0m
+[0;32mI (445009) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (445009) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (445009) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (445369) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (455389) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (455389) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (455389) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (455769) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (465799) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (466319) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (466319) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (466319) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (466539) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (476569) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (476569) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (476569) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (476759) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (486779) DHT: Timeout waiting for bit 36 pulse finish[0m
+[1;31mE (487299) DHT: Timeout waiting for bit 30 pulse finish[0m
+[0;32mI (487819) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (487819) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (487819) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (488019) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (498049) DHT: Timeout waiting for bit 34 end[0m
+[0;32mI (498569) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (498569) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (498569) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (498769) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (508789) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (508789) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (508789) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (510039) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (520059) DHT: Read from DHT: Humidity: 99.0%, Temperature: 27.0°C[0m
+[0;32mI (520059) WEATHER_STATION: Humidity: 99.0%, Temp: 27.0C[0m
+[0;32mI (520059) WEATHER_STATION: JSON Payload: {"temperature":27,"humidity":99}[0m
+[0;32mI (520379) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (530399) DHT: Read from DHT: Humidity: 94.0%, Temperature: 27.0°C[0m
+[0;32mI (530399) WEATHER_STATION: Humidity: 94.0%, Temp: 27.0C[0m
+[0;32mI (530399) WEATHER_STATION: JSON Payload: {"temperature":27,"humidity":94}[0m
+[0;32mI (530739) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (540759) DHT: Timeout waiting for bit 14 pulse finish[0m
+[0;32mI (541279) DHT: Read from DHT: Humidity: 90.0%, Temperature: 25.0°C[0m
+[0;32mI (541279) WEATHER_STATION: Humidity: 90.0%, Temp: 25.0C[0m
+[0;32mI (541279) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":90}[0m
+[0;32mI (541879) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (551909) DHT: Timeout waiting for bit 13 end[0m
+[0;32mI (552429) DHT: Read from DHT: Humidity: 82.0%, Temperature: 25.0°C[0m
+[0;32mI (552429) WEATHER_STATION: Humidity: 82.0%, Temp: 25.0C[0m
+[0;32mI (552429) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":82}[0m
+[0;32mI (552639) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (562669) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (563189) DHT: Read from DHT: Humidity: 77.0%, Temperature: 25.0°C[0m
+[0;32mI (563189) WEATHER_STATION: Humidity: 77.0%, Temp: 25.0C[0m
+[0;32mI (563189) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":77}[0m
+[0;32mI (563699) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (573719) DHT: Timeout waiting for bit 33 end[0m
+[1;31mE (574229) DHT: Timeout waiting for bit 4 end[0m
+[0;32mI (574759) DHT: Read from DHT: Humidity: 78.0%, Temperature: 24.0°C[0m
+[0;32mI (574759) WEATHER_STATION: Humidity: 78.0%, Temp: 24.0C[0m
+[0;32mI (574759) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":78}[0m
+[0;32mI (575069) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (585089) DHT: Read from DHT: Humidity: 78.0%, Temperature: 24.0°C[0m
+[0;32mI (585089) WEATHER_STATION: Humidity: 78.0%, Temp: 24.0C[0m
+[0;32mI (585089) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":78}[0m
+[0;32mI (585299) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (595329) DHT: Read from DHT: Humidity: 72.0%, Temperature: 24.0°C[0m
+[0;32mI (595329) WEATHER_STATION: Humidity: 72.0%, Temp: 24.0C[0m
+[0;32mI (595329) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":72}[0m
+[0;32mI (595549) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (605559) DHT: Timeout waiting for bit 0 end[0m
+[0;32mI (606089) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (606089) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (606089) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[0;32mI (606399) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (616429) DHT: Timeout waiting for bit 33 pulse finish[0m
+[0;32mI (616949) DHT: Read from DHT: Humidity: 63.0%, Temperature: 24.0°C[0m
+[0;32mI (616949) WEATHER_STATION: Humidity: 63.0%, Temp: 24.0C[0m
+[0;32mI (616949) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":63}[0m
+[0;32mI (617149) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (627169) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (627169) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (627169) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (627389) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (637419) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (637419) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (637419) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (637629) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (647649) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (647649) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (647649) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (647869) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (657899) DHT: Timeout waiting for bit 33 end[0m
+[0;32mI (658419) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (658419) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (658419) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (658729) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (668749) DHT: Timeout waiting for bit 24 end[0m
+[0;32mI (669269) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (669269) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (669269) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (669479) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (679499) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (679499) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (679499) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (679719) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (689739) DHT: Timeout waiting for bit 2 pulse finish[0m
+[0;32mI (690269) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (690269) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (690269) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (690679) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (700709) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (701229) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (701229) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (701229) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (701469) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (711499) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (711499) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (711499) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (711769) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (721799) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (721799) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (721799) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (722209) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (732239) DHT: Timeout waiting for bit 28 pulse finish[0m
+[0;32mI (732759) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (732759) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (732759) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (732969) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (742989) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (742989) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (742989) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (743309) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (753329) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (753329) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (753329) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (753529) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (763549) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (763549) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (763549) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (763889) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (773919) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (773919) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (773919) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (774149) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (784169) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (784689) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (784689) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (784689) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (785089) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (795109) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (795109) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (795109) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (795329) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (805349) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (805349) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (805349) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (805569) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (815589) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (815589) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (815589) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (815819) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (825839) DHT: Timeout waiting for bit 32 end[0m
+[0;32mI (826359) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (826359) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (826359) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (826769) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (836789) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (836789) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (836789) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (836989) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (847019) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (847019) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (847019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (847349) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (857369) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (857369) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (857369) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (857689) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (867719) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (867719) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (867719) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (867949) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (877969) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (878489) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (878489) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (878489) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (878679) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (888709) DHT: Timeout waiting for bit 25 end[0m
+[1;31mE (889229) DHT: Timeout waiting for bit 6 end[0m
+[0;32mI (889749) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (889749) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (889749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (889949) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (899969) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (899969) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (899969) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (900189) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (910209) DHT: Read from DHT: Humidity: 74.0%, Temperature: 24.0°C[0m
+[0;32mI (910209) WEATHER_STATION: Humidity: 74.0%, Temp: 24.0C[0m
+[0;32mI (910209) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":74}[0m
+[0;32mI (910429) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (920449) DHT: Read from DHT: Humidity: 85.0%, Temperature: 25.0°C[0m
+[0;32mI (920449) WEATHER_STATION: Humidity: 85.0%, Temp: 25.0C[0m
+[0;32mI (920449) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":85}[0m
+[0;32mI (920769) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (930789) DHT: Read from DHT: Humidity: 63.0%, Temperature: 25.0°C[0m
+[0;32mI (930789) WEATHER_STATION: Humidity: 63.0%, Temp: 25.0C[0m
+[0;32mI (930789) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":63}[0m
+[0;32mI (931009) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (941039) DHT: Read from DHT: Humidity: 96.0%, Temperature: 26.0°C[0m
+[0;32mI (941039) WEATHER_STATION: Humidity: 96.0%, Temp: 26.0C[0m
+[0;32mI (941039) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":96}[0m
+[0;32mI (941259) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (951269) DHT: Timeout waiting for bit 0 start[0m
+[0;32mI (951799) DHT: Read from DHT: Humidity: 77.0%, Temperature: 25.0°C[0m
+[0;32mI (951799) WEATHER_STATION: Humidity: 77.0%, Temp: 25.0C[0m
+[0;32mI (951799) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":77}[0m
+[0;32mI (952009) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (962029) DHT: Timeout waiting for bit 30 pulse finish[0m
+[0;32mI (962549) DHT: Read from DHT: Humidity: 96.0%, Temperature: 27.0°C[0m
+[0;32mI (962549) WEATHER_STATION: Humidity: 96.0%, Temp: 27.0C[0m
+[0;32mI (962549) WEATHER_STATION: JSON Payload: {"temperature":27,"humidity":96}[0m
+[0;32mI (962759) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (972779) DHT: Read from DHT: Humidity: 96.0%, Temperature: 27.0°C[0m
+[0;32mI (972779) WEATHER_STATION: Humidity: 96.0%, Temp: 27.0C[0m
+[0;32mI (972779) WEATHER_STATION: JSON Payload: {"temperature":27,"humidity":96}[0m
+[0;32mI (973019) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (983049) DHT: Read from DHT: Humidity: 92.0%, Temperature: 26.0°C[0m
+[0;32mI (983049) WEATHER_STATION: Humidity: 92.0%, Temp: 26.0C[0m
+[0;32mI (983049) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":92}[0m
+[0;32mI (983339) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (993359) DHT: Read from DHT: Humidity: 89.0%, Temperature: 26.0°C[0m
+[0;32mI (993359) WEATHER_STATION: Humidity: 89.0%, Temp: 26.0C[0m
+[0;32mI (993359) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":89}[0m
+[0;32mI (993889) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1003909) DHT: Timeout waiting for bit 38 pulse finish[0m
+[1;31mE (1004429) DHT: Timeout waiting for bit 29 pulse finish[0m
+[0;32mI (1004949) DHT: Read from DHT: Humidity: 71.0%, Temperature: 25.0°C[0m
+[0;32mI (1004949) WEATHER_STATION: Humidity: 71.0%, Temp: 25.0C[0m
+[0;32mI (1004949) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":71}[0m
+[0;32mI (1005279) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1015299) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1015819) DHT: Read from DHT: Humidity: 66.0%, Temperature: 25.0°C[0m
+[0;32mI (1015819) WEATHER_STATION: Humidity: 66.0%, Temp: 25.0C[0m
+[0;32mI (1015819) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":66}[0m
+[0;32mI (1016109) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1026129) DHT: Read from DHT: Humidity: 65.0%, Temperature: 25.0°C[0m
+[0;32mI (1026129) WEATHER_STATION: Humidity: 65.0%, Temp: 25.0C[0m
+[0;32mI (1026129) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":65}[0m
+[0;32mI (1026349) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1036369) DHT: Read from DHT: Humidity: 64.0%, Temperature: 25.0°C[0m
+[0;32mI (1036369) WEATHER_STATION: Humidity: 64.0%, Temp: 25.0C[0m
+[0;32mI (1036369) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":64}[0m
+[0;32mI (1036589) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1046609) DHT: Read from DHT: Humidity: 63.0%, Temperature: 25.0°C[0m
+[0;32mI (1046609) WEATHER_STATION: Humidity: 63.0%, Temp: 25.0C[0m
+[0;32mI (1046609) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":63}[0m
+[0;32mI (1047039) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1057059) DHT: Timeout waiting for bit 16 end[0m
+[0;32mI (1057579) DHT: Read from DHT: Humidity: 62.0%, Temperature: 25.0°C[0m
+[0;32mI (1057579) WEATHER_STATION: Humidity: 62.0%, Temp: 25.0C[0m
+[0;32mI (1057579) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":62}[0m
+[0;32mI (1057779) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1067809) DHT: Read from DHT: Humidity: 62.0%, Temperature: 25.0°C[0m
+[0;32mI (1067809) WEATHER_STATION: Humidity: 62.0%, Temp: 25.0C[0m
+[0;32mI (1067809) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":62}[0m
+[0;32mI (1068129) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1078159) DHT: Timeout waiting for bit 17 pulse finish[0m
+[0;32mI (1078679) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1078679) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1078679) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1078979) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1088999) DHT: Timeout waiting for bit 9 end[0m
+[0;32mI (1089529) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1089529) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1089529) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1089709) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1099739) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1099739) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1099739) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1099969) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1109999) DHT: Timeout waiting for bit 37 pulse finish[0m
+[1;31mE (1110519) DHT: Timeout waiting for bit 13 end[0m
+[0;32mI (1111039) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1111039) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1111039) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1111229) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1121259) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1121259) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1121259) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1121679) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1131709) DHT: Timeout waiting for bit 30 pulse finish[0m
+[1;31mE (1132219) DHT: Timeout waiting for bit 2 end[0m
+[0;32mI (1132749) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1132749) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1132749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1133049) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1143069) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1143069) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1143069) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1143309) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1153339) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1153859) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1153859) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1153859) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1154149) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1164169) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1164169) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1164169) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1164489) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1174509) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1174509) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1174509) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1174839) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1184859) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1184859) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1184859) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1185069) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1195099) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1195099) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1195099) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1195309) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1205339) DHT: Timeout waiting for bit 30 pulse finish[0m
+[0;32mI (1205859) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1205859) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1205859) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1206069) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1216089) DHT: Timeout waiting for bit 29 pulse finish[0m
+[1;31mE (1216599) DHT: Timeout waiting for bit 2 end[0m
+[0;32mI (1217129) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1217129) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1217129) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1217319) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1227339) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1227339) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1227339) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1227679) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1237699) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1237699) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1237699) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1237929) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1247959) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1248479) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1248479) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1248479) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1248769) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1258799) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1258799) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1258799) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1259209) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1269229) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1269229) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1269229) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1269569) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1279589) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1280109) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1280109) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1280109) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1280309) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1290329) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1290329) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1290329) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1290499) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1300519) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1300519) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1300519) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1300769) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1310789) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1310789) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1310789) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1311049) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1321079) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1321079) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1321079) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1321369) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1331389) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1331389) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1331389) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1331609) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1341629) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1341629) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1341629) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1341869) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1351889) DHT: Timeout waiting for bit 39 pulse finish[0m
+[1;31mE (1352409) DHT: Timeout waiting for bit 19 end[0m
+[0;32mI (1352929) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1352929) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1352929) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1353319) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1363339) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1363339) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1363339) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1363559) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1373579) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1373579) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1373579) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1373789) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1383819) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1383819) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1383819) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1384039) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1394059) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1394059) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1394059) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1394279) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1404309) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1404309) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1404309) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1409329) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1409329) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1409329) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1409329) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1419359) DHT: Timeout waiting for bit 26 pulse finish[0m
+[0;32mI (1419879) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1419879) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1419879) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1424899) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1424899) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1424899) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1424899) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1434929) DHT: Timeout waiting for bit 10 end[0m
+[0;32mI (1435449) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1435449) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1435449) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1440469) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1440469) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1440469) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1440469) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1450499) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1451019) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1451019) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1451019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1456039) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1456039) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1456039) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1456039) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1466069) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1466589) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1466589) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1466589) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1471609) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1471609) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1471609) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1471609) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1481639) DHT: Timeout waiting for bit 39 pulse finish[0m
+[1;31mE (1482159) DHT: Timeout waiting for bit 19 end[0m
+[0;32mI (1482679) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1482679) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1482679) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1487699) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1487699) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1487699) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1487699) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1497729) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1497729) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1497729) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1502749) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1502749) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1502749) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1502749) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1512779) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1512779) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1512779) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1517799) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1517799) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1517799) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1517799) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1527829) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1527829) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1527829) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1532849) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1532849) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1532849) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1532849) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1542879) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1542879) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1542879) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1547899) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1547899) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1547899) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1547899) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1557929) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1558449) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1558449) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1558449) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1563469) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1563469) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1563469) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1563469) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1573499) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1574019) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1574019) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1574019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[1;31mE (1579039) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1579039) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1579039) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1579039) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1589069) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1589069) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1589069) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1589289) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1599319) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1599319) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1599319) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1600109) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1610129) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1610129) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1610129) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1610349) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1620369) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1620369) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1620369) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1620569) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1630599) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1630599) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1630599) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1630829) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1640849) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1640849) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1640849) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1641039) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1651069) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1651069) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1651069) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1651299) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1661329) DHT: Timeout waiting for bit 18 end[0m
+[0;32mI (1661849) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1661849) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1661849) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1662059) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1672089) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1672089) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1672089) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1672309) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1682339) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1682859) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1682859) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1682859) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1683199) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1693219) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1693219) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1693219) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1695569) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1705589) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1706109) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1706109) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1706109) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1706319) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1716349) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1716869) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1716869) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1716869) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1717069) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1727089) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1727609) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1727609) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1727609) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1727799) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1737829) DHT: Timeout waiting for bit 17 pulse finish[0m
+[0;32mI (1738349) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1738349) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1738349) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1738659) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1748689) DHT: Timeout waiting for bit 19 pulse finish[0m
+[0;32mI (1749209) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1749209) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1749209) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1749409) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1759429) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1759429) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1759429) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1759769) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1769799) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1770319) DHT: Read from DHT: Humidity: 60.0%, Temperature: 24.0°C[0m
+[0;32mI (1770319) WEATHER_STATION: Humidity: 60.0%, Temp: 24.0C[0m
+[0;32mI (1770319) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":60}[0m
+[0;32mI (1770509) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1780529) DHT: Timeout waiting for bit 38 pulse finish[0m
+[1;31mE (1781049) DHT: Timeout waiting for bit 9 pulse finish[0m
+[0;32mI (1781569) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1781569) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1781569) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1786589) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1786589) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1786589) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1786589) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1796619) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1797139) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1797139) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1797139) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1801849) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1811879) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1811879) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1811879) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1812239) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1822259) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1822259) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1822259) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1822529) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (1832559) DHT: Timeout waiting for bit 11 end[0m
+[1;31mE (1833079) DHT: Timeout waiting for bit 18 pulse finish[0m
+[0;32mI (1833599) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1833599) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1833599) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (1833909) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (1843929) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1843929) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1843929) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1848949) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1848949) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1848949) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1848949) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1858979) DHT: Timeout waiting for bit 16 pulse finish[0m
+[0;32mI (1859499) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1859499) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1859499) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1864519) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1864519) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1864519) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1864519) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1874549) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1875069) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1875069) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1875069) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1880089) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1880089) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1880089) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1880089) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1890119) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1890639) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1890639) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1890639) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1895659) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1895659) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1895659) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1895659) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1905689) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1906209) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1906209) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1906209) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1911229) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1911229) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1911229) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1911229) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1921259) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1921259) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1921259) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1926279) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1926279) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1926279) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1926279) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1936309) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1936309) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1936309) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1941329) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1941329) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1941329) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1941329) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1951359) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1951879) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1951879) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1951879) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1956899) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1956899) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1956899) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1956899) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1966929) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1966929) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1966929) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1971949) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1971949) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1971949) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1971949) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (1981979) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (1982499) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1982499) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1982499) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (1987519) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (1987519) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (1987519) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (1987519) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (1997549) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (1997549) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (1997549) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[1;31mE (2002569) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (2002569) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (2002569) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (2002569) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (2012599) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2013119) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2013119) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2013119) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2013509) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2023539) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2024059) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2024059) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2024059) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2024389) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2034409) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2034409) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2034409) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2034909) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2044929) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2044929) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2044929) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2045159) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2055189) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2055709) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2055709) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2055709) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2056029) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2066049) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2066569) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2066569) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2066569) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2066879) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2076899) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2076899) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2076899) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2077809) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2087839) DHT: Timeout waiting for bit 30 pulse finish[0m
+[1;31mE (2088349) DHT: Timeout waiting for bit 2 pulse finish[0m
+[1;31mE (2088879) DHT: Timeout waiting for bit 18 pulse finish[0m
+[1;31mE (2089379) DHT: Failed to read from DHT sensor after multiple retries.[0m
+[1;31mE (2089379) WEATHER_STATION: Failed to read from DHT sensor![0m
+[0;32mI (2099399) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2099399) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2099399) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2099729) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2109749) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2109749) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2109749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2109969) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2119999) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2119999) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2119999) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2120649) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2130669) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2130669) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2130669) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2130959) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2140989) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2140989) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2140989) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2141299) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2151329) DHT: Timeout waiting for bit 28 pulse finish[0m
+[1;31mE (2151849) DHT: Timeout waiting for bit 11 end[0m
+[0;32mI (2152369) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2152369) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2152369) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2152769) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2162799) DHT: Timeout waiting for bit 28 pulse finish[0m
+[0;32mI (2163319) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2163319) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2163319) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2163529) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2173549) DHT: Timeout waiting for bit 38 end[0m
+[1;31mE (2174069) DHT: Timeout waiting for bit 9 end[0m
+[0;32mI (2174589) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2174589) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2174589) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2174789) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2184809) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2184809) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2184809) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2185129) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2195149) DHT: Timeout waiting for bit 3 pulse finish[0m
+[0;32mI (2195679) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2195679) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2195679) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2195989) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2206009) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2206009) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2206009) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2206429) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2216449) DHT: Timeout waiting for bit 0 end[0m
+[0;32mI (2216979) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2216979) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2216979) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2217199) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2227229) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2227749) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2227749) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2227749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2228149) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2238179) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2238179) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2238179) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2238379) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2248409) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2248409) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2248409) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2248719) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2258749) DHT: Timeout waiting for bit 24 end[0m
+[0;32mI (2259269) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2259269) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2259269) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2259579) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2269609) DHT: Timeout waiting for bit 25 end[0m
+[1;31mE (2270129) DHT: Timeout waiting for bit 18 pulse finish[0m
+[0;32mI (2270649) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2270649) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2270649) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2270949) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2280969) DHT: Timeout waiting for bit 38 pulse finish[0m
+[1;31mE (2281489) DHT: Timeout waiting for bit 11 end[0m
+[0;32mI (2282009) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2282009) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2282009) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2282219) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2292239) DHT: Timeout waiting for bit 35 pulse finish[0m
+[0;32mI (2292759) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2292759) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2292759) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2292959) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2302979) DHT: Timeout waiting for bit 0 end[0m
+[0;32mI (2303509) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2303509) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2303509) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2306679) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2316709) DHT: Timeout waiting for bit 21 end[0m
+[0;32mI (2317229) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2317229) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2317229) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2317649) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2327669) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2327669) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2327669) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2327999) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2338019) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2338019) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2338019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2338429) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2348449) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2348449) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2348449) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2348649) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2358669) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2358669) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2358669) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2359009) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2369039) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2369039) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2369039) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2369669) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2379699) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2380219) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2380219) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2380219) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2380509) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2390539) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2390539) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2390539) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2390759) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2400789) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2400789) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2400789) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2400999) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2411019) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2411019) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2411019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2411369) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2421389) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2421909) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2421909) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2421909) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2422189) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2432219) DHT: Timeout waiting for bit 19 pulse finish[0m
+[0;32mI (2432739) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2432739) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2432739) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2432959) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2442989) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2442989) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2442989) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2443169) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2453189) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2453189) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2453189) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[1;31mE (2458209) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (2458209) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (2458209) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (2458209) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (2468239) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2468239) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2468239) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2468989) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2479019) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2479019) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2479019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2479239) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2489259) DHT: Timeout waiting for bit 29 pulse finish[0m
+[0;32mI (2489779) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2489779) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2489779) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2490199) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2500229) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2500749) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2500749) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2500749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2500949) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2510969) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2510969) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2510969) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2511389) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2521409) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2521409) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2521409) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2521629) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2531659) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2532179) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2532179) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2532179) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2532489) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2542509) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2542509) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2542509) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2542729) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2552749) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2552749) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2552749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2552959) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2562989) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2562989) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2562989) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2563409) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2573439) DHT: Timeout waiting for bit 31 pulse finish[0m
+[0;32mI (2573959) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2573959) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2573959) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2574879) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2584899) DHT: Timeout waiting for bit 37 pulse finish[0m
+[1;31mE (2585419) DHT: Timeout waiting for bit 35 end[0m
+[0;32mI (2585939) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2585939) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2585939) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2586449) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2596469) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2596469) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2596469) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2596819) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2606839) DHT: Read from DHT: Humidity: 61.0%, Temperature: 24.0°C[0m
+[0;32mI (2606839) WEATHER_STATION: Humidity: 61.0%, Temp: 24.0C[0m
+[0;32mI (2606839) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":61}[0m
+[0;32mI (2607059) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2617079) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2617079) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2617079) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2617369) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2627389) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2627389) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2627389) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2627649) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2637679) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2637679) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2637679) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2637959) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2647989) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2648509) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2648509) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2648509) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2648909) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2658929) DHT: Timeout waiting for bit 4 pulse finish[0m
+[0;32mI (2659459) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2659459) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2659459) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2659869) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2669889) DHT: Read from DHT: Humidity: 62.0%, Temperature: 24.0°C[0m
+[0;32mI (2669889) WEATHER_STATION: Humidity: 62.0%, Temp: 24.0C[0m
+[0;32mI (2669889) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":62}[0m
+[0;32mI (2670209) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2680229) DHT: Timeout waiting for bit 2 end[0m
+[0;32mI (2680759) DHT: Read from DHT: Humidity: 94.0%, Temperature: 25.0°C[0m
+[0;32mI (2680759) WEATHER_STATION: Humidity: 94.0%, Temp: 25.0C[0m
+[0;32mI (2680759) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":94}[0m
+[0;32mI (2681169) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2691189) DHT: Read from DHT: Humidity: 94.0%, Temperature: 25.0°C[0m
+[0;32mI (2691189) WEATHER_STATION: Humidity: 94.0%, Temp: 25.0C[0m
+[0;32mI (2691189) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":94}[0m
+[0;32mI (2691519) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2701549) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2702069) DHT: Read from DHT: Humidity: 99.0%, Temperature: 29.0°C[0m
+[0;32mI (2702069) WEATHER_STATION: Humidity: 99.0%, Temp: 29.0C[0m
+[0;32mI (2702069) WEATHER_STATION: JSON Payload: {"temperature":29,"humidity":99}[0m
+[0;32mI (2702269) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2712289) DHT: Timeout waiting for bit 23 end[0m
+[1;31mE (2712799) DHT: Timeout waiting for bit 5 end[0m
+[0;32mI (2713329) DHT: Read from DHT: Humidity: 95.0%, Temperature: 28.0°C[0m
+[0;32mI (2713329) WEATHER_STATION: Humidity: 95.0%, Temp: 28.0C[0m
+[0;32mI (2713329) WEATHER_STATION: JSON Payload: {"temperature":28,"humidity":95}[0m
+[0;32mI (2713739) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2723759) DHT: Timeout waiting for bit 11 pulse finish[0m
+[0;32mI (2724279) DHT: Read from DHT: Humidity: 94.0%, Temperature: 27.0°C[0m
+[0;32mI (2724279) WEATHER_STATION: Humidity: 94.0%, Temp: 27.0C[0m
+[0;32mI (2724279) WEATHER_STATION: JSON Payload: {"temperature":27,"humidity":94}[0m
+[0;32mI (2724489) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2734509) DHT: Timeout waiting for bit 36 pulse finish[0m
+[1;31mE (2735029) DHT: Timeout waiting for bit 9 pulse finish[0m
+[0;32mI (2735549) DHT: Read from DHT: Humidity: 91.0%, Temperature: 26.0°C[0m
+[0;32mI (2735549) WEATHER_STATION: Humidity: 91.0%, Temp: 26.0C[0m
+[0;32mI (2735549) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":91}[0m
+[0;32mI (2735749) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2745769) DHT: Read from DHT: Humidity: 91.0%, Temperature: 26.0°C[0m
+[0;32mI (2745769) WEATHER_STATION: Humidity: 91.0%, Temp: 26.0C[0m
+[0;32mI (2745769) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":91}[0m
+[0;32mI (2745969) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2755999) DHT: Read from DHT: Humidity: 85.0%, Temperature: 26.0°C[0m
+[0;32mI (2755999) WEATHER_STATION: Humidity: 85.0%, Temp: 26.0C[0m
+[0;32mI (2755999) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":85}[0m
+[0;32mI (2756229) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2766249) DHT: Read from DHT: Humidity: 81.0%, Temperature: 25.0°C[0m
+[0;32mI (2766249) WEATHER_STATION: Humidity: 81.0%, Temp: 25.0C[0m
+[0;32mI (2766249) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":81}[0m
+[0;32mI (2766579) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2776609) DHT: Read from DHT: Humidity: 78.0%, Temperature: 25.0°C[0m
+[0;32mI (2776609) WEATHER_STATION: Humidity: 78.0%, Temp: 25.0C[0m
+[0;32mI (2776609) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":78}[0m
+[0;32mI (2776919) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2786939) DHT: Timeout waiting for bit 37 pulse finish[0m
+[1;31mE (2787459) DHT: Timeout waiting for bit 9 end[0m
+[0;32mI (2787979) DHT: Read from DHT: Humidity: 75.0%, Temperature: 25.0°C[0m
+[0;32mI (2787979) WEATHER_STATION: Humidity: 75.0%, Temp: 25.0C[0m
+[0;32mI (2787979) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":75}[0m
+[0;32mI (2788379) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2798409) DHT: Timeout waiting for bit 27 pulse finish[0m
+[0;32mI (2798929) DHT: Read from DHT: Humidity: 70.0%, Temperature: 25.0°C[0m
+[0;32mI (2798929) WEATHER_STATION: Humidity: 70.0%, Temp: 25.0C[0m
+[0;32mI (2798929) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":70}[0m
+[0;32mI (2799239) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2809269) DHT: Read from DHT: Humidity: 70.0%, Temperature: 25.0°C[0m
+[0;32mI (2809269) WEATHER_STATION: Humidity: 70.0%, Temp: 25.0C[0m
+[0;32mI (2809269) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":70}[0m
+[0;32mI (2809479) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2819499) DHT: Read from DHT: Humidity: 70.0%, Temperature: 24.0°C[0m
+[0;32mI (2819499) WEATHER_STATION: Humidity: 70.0%, Temp: 24.0C[0m
+[0;32mI (2819499) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":70}[0m
+[0;32mI (2819709) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2829729) DHT: Read from DHT: Humidity: 67.0%, Temperature: 24.0°C[0m
+[0;32mI (2829729) WEATHER_STATION: Humidity: 67.0%, Temp: 24.0C[0m
+[0;32mI (2829729) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":67}[0m
+[0;32mI (2829959) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2839979) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2839979) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2839979) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[0;32mI (2840199) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2850219) DHT: Read from DHT: Humidity: 69.0%, Temperature: 24.0°C[0m
+[0;32mI (2850219) WEATHER_STATION: Humidity: 69.0%, Temp: 24.0C[0m
+[0;32mI (2850219) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":69}[0m
+[0;32mI (2850669) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2860689) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (2861209) DHT: Read from DHT: Humidity: 69.0%, Temperature: 24.0°C[0m
+[0;32mI (2861209) WEATHER_STATION: Humidity: 69.0%, Temp: 24.0C[0m
+[0;32mI (2861209) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":69}[0m
+[0;32mI (2861499) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2871519) DHT: Read from DHT: Humidity: 69.0%, Temperature: 24.0°C[0m
+[0;32mI (2871519) WEATHER_STATION: Humidity: 69.0%, Temp: 24.0C[0m
+[0;32mI (2871519) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":69}[0m
+[0;32mI (2871739) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2881769) DHT: Timeout waiting for bit 37 pulse finish[0m
+[0;32mI (2882289) DHT: Read from DHT: Humidity: 68.0%, Temperature: 24.0°C[0m
+[0;32mI (2882289) WEATHER_STATION: Humidity: 68.0%, Temp: 24.0C[0m
+[0;32mI (2882289) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":68}[0m
+[0;32mI (2882589) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2892619) DHT: Timeout waiting for bit 30 pulse finish[0m
+[1;31mE (2893139) DHT: Timeout waiting for bit 32 end[0m
+[0;32mI (2893659) DHT: Read from DHT: Humidity: 67.0%, Temperature: 24.0°C[0m
+[0;32mI (2893659) WEATHER_STATION: Humidity: 67.0%, Temp: 24.0C[0m
+[0;32mI (2893659) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":67}[0m
+[0;32mI (2893859) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2903879) DHT: Timeout waiting for bit 18 pulse finish[0m
+[0;32mI (2904399) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2904399) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2904399) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[0;32mI (2904609) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (2914629) DHT: Timeout waiting for bit 19 end[0m
+[1;31mE (2915149) DHT: Timeout waiting for bit 11 end[0m
+[0;32mI (2915669) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2915669) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2915669) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (2920689) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (2920689) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (2920689) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (2920689) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (2930719) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2930719) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2930719) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (2935739) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (2935739) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (2935739) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (2935739) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (2945769) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2945769) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2945769) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[0;32mI (2945989) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2956019) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2956019) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2956019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[0;32mI (2956429) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (2966449) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2966449) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2966449) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (2971469) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (2971469) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (2971469) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (2971469) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (2981499) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (2981499) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (2981499) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (2986519) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (2986519) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (2986519) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (2986519) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (2996549) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (2996549) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (2996549) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3001579) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3001579) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3001579) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3001579) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3011609) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3011609) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3011609) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3016629) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3016629) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3016629) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3016629) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3026659) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3026659) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3026659) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3031679) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3031679) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3031679) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3031679) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3041709) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3041709) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3041709) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3046729) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3046729) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3046729) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3046729) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3056759) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3056759) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3056759) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3061789) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3061789) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3061789) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3061789) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3071819) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3071819) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3071819) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3076839) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3076839) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3076839) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3076839) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3086869) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3086869) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3086869) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3091889) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3091889) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3091889) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3091889) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3101919) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3101919) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3101919) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[0;32mI (3102149) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3112179) DHT: Timeout waiting for bit 18 pulse finish[0m
+[0;32mI (3112699) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3112699) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3112699) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[0;32mI (3112999) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (3123019) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3123019) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3123019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[0;32mI (3123249) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3133279) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3133799) DHT: Read from DHT: Humidity: 63.0%, Temperature: 24.0°C[0m
+[0;32mI (3133799) WEATHER_STATION: Humidity: 63.0%, Temp: 24.0C[0m
+[0;32mI (3133799) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":63}[0m
+[1;31mE (3138819) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3138819) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3138819) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3138819) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3148849) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3149369) DHT: Read from DHT: Humidity: 63.0%, Temperature: 24.0°C[0m
+[0;32mI (3149369) WEATHER_STATION: Humidity: 63.0%, Temp: 24.0C[0m
+[0;32mI (3149369) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":63}[0m
+[1;31mE (3154389) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3154389) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3154389) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3154389) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3164419) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3164939) DHT: Read from DHT: Humidity: 63.0%, Temperature: 24.0°C[0m
+[0;32mI (3164939) WEATHER_STATION: Humidity: 63.0%, Temp: 24.0C[0m
+[0;32mI (3164939) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":63}[0m
+[1;31mE (3169959) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3169959) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3169959) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3169959) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3179989) DHT: Read from DHT: Humidity: 63.0%, Temperature: 24.0°C[0m
+[0;32mI (3179989) WEATHER_STATION: Humidity: 63.0%, Temp: 24.0C[0m
+[0;32mI (3179989) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":63}[0m
+[1;31mE (3185009) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3185009) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3185009) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3185009) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3195039) DHT: Timeout waiting for bit 39 pulse finish[0m
+[1;31mE (3195559) DHT: Timeout waiting for bit 20 pulse finish[0m
+[0;32mI (3196079) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3196079) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3196079) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3201099) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3201099) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3201099) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3201099) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3211129) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3211129) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3211129) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3216149) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3216149) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3216149) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3216149) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3226179) DHT: Timeout waiting for bit 38 pulse finish[0m
+[0;32mI (3226699) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3226699) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3226699) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3231719) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3231719) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3231719) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3231719) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3241749) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3241749) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3241749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3246769) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3246769) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3246769) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3246769) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3256799) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3257319) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3257319) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3257319) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3262339) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3262339) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3262339) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3262339) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3272369) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3272369) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3272369) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3277389) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3277389) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3277389) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3277389) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3287419) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3287419) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3287419) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3292439) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3292439) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3292439) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3292439) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3302469) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3302469) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3302469) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3307489) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3307489) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3307489) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3307489) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3317519) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3317519) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3317519) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3322539) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3322539) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3322539) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3322539) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3332569) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3332569) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3332569) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3337589) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3337589) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3337589) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3337589) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3347619) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3348139) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3348139) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3348139) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3353159) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3353159) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3353159) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3353159) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3363189) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3363189) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3363189) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3368209) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3368209) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3368209) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3368209) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3378239) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3378239) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3378239) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3383259) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3383259) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3383259) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3383259) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3393289) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3393809) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3393809) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3393809) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3398829) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3398829) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3398829) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3398829) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3408859) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3408859) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3408859) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3413879) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3413879) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3413879) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3413879) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3423909) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3423909) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3423909) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3428929) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3428929) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3428929) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3428929) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3438959) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3439479) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3439479) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3439479) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3444499) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3444499) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3444499) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3444499) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3454529) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3454529) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3454529) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3459549) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3459549) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3459549) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3459549) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3469579) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3470099) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3470099) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3470099) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3475119) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3475119) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3475119) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3475119) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3485149) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3485149) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3485149) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3490169) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3490169) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3490169) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3490169) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3500199) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3500199) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3500199) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3505219) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3505219) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3505219) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3505219) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3515249) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3515769) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3515769) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3515769) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3520789) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3520789) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3520789) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3520789) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3530819) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3530819) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3530819) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3535839) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3535839) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3535839) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3535839) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3545869) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3546389) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3546389) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3546389) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3551409) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3551409) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3551409) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3551409) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3561439) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3561439) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3561439) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3566459) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3566459) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3566459) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3566459) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3576489) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (3576489) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (3576489) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (3581509) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3581509) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3581509) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3581509) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3591539) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3592059) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3592059) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3592059) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3597079) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3597079) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3597079) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3597079) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3607109) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3607109) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3607109) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3612129) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3612129) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3612129) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3612129) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3622159) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3622679) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3622679) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3622679) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3627699) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3627699) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3627699) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3627699) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3637729) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3637729) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3637729) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3642749) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3642749) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3642749) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3642749) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3652779) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3652779) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3652779) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (3657799) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3657799) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3657799) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3657799) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3667829) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3668349) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3668349) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3668349) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3673369) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3673369) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3673369) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3673369) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3683399) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3683399) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3683399) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3688419) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3688419) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3688419) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3688419) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3698449) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3698969) DHT: Read from DHT: Humidity: 67.0%, Temperature: 24.0°C[0m
+[0;32mI (3698969) WEATHER_STATION: Humidity: 67.0%, Temp: 24.0C[0m
+[0;32mI (3698969) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":67}[0m
+[1;31mE (3703989) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3703989) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3703989) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3703989) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3714019) DHT: Read from DHT: Humidity: 67.0%, Temperature: 24.0°C[0m
+[0;32mI (3714019) WEATHER_STATION: Humidity: 67.0%, Temp: 24.0C[0m
+[0;32mI (3714019) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":67}[0m
+[1;31mE (3719039) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3719039) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3719039) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3719039) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3729069) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3729589) DHT: Read from DHT: Humidity: 67.0%, Temperature: 24.0°C[0m
+[0;32mI (3729589) WEATHER_STATION: Humidity: 67.0%, Temp: 24.0C[0m
+[0;32mI (3729589) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":67}[0m
+[1;31mE (3734609) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3734609) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3734609) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3734609) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3744639) DHT: Read from DHT: Humidity: 67.0%, Temperature: 24.0°C[0m
+[0;32mI (3744639) WEATHER_STATION: Humidity: 67.0%, Temp: 24.0C[0m
+[0;32mI (3744639) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":67}[0m
+[1;31mE (3749659) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3749659) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3749659) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3749659) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3759689) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3759689) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3759689) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3764709) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3764709) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3764709) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3764709) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3774739) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3774739) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3774739) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3779759) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3779759) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3779759) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3779759) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3789789) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3790309) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3790309) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3790309) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3795329) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3795329) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3795329) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3795329) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3805359) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3805359) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3805359) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3810379) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3810379) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3810379) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3810379) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3820409) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3820409) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3820409) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3825429) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3825429) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3825429) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3825429) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3835459) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3835979) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3835979) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3835979) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3840999) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3840999) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3840999) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3840999) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3851029) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3851029) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3851029) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3856049) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3856049) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3856049) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3856049) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3866079) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3866599) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3866599) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3866599) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3871619) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3871619) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3871619) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3871619) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (3881649) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3881649) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3881649) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[1;31mE (3886669) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (3886669) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (3886669) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3886669) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (3896699) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3897219) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3897219) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3897219) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[0;32mI (3898779) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (3908799) DHT: Read from DHT: Humidity: 66.0%, Temperature: 24.0°C[0m
+[0;32mI (3908799) WEATHER_STATION: Humidity: 66.0%, Temp: 24.0C[0m
+[0;32mI (3908799) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":66}[0m
+[0;32mI (3909209) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3919229) DHT: Timeout waiting for bit 18 end[0m
+[0;32mI (3919749) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3919749) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3919749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3920349) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3930379) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3930899) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3930899) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3930899) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3931189) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3941219) DHT: Timeout waiting for bit 27 pulse finish[0m
+[1;31mE (3941739) DHT: Timeout waiting for bit 29 pulse finish[0m
+[0;32mI (3942259) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3942259) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3942259) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3942789) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3952819) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3953339) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3953339) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3953339) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3953859) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (3963879) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3963879) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3963879) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3964389) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3974409) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (3974929) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3974929) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3974929) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3975449) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (3985479) DHT: Timeout waiting for bit 18 end[0m
+[0;32mI (3985999) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3985999) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3985999) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3986289) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (3996309) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (3996309) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (3996309) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (3996529) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (4006549) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4006549) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4006549) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (4006759) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (4016789) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4016789) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4016789) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (4017229) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (4027249) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4027769) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4027769) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4027769) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (4028209) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (4038229) DHT: Timeout waiting for bit 19 end[0m
+[0;32mI (4038749) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4038749) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4038749) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (4038999) WEATHER_STATION: HTTP POST Status = 201[0m
+[0;32mI (4049029) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4049029) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4049029) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[0;32mI (4049279) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (4059299) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4059819) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (4059819) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (4059819) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[0;32mI (4062999) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (4073019) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4073539) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (4073539) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (4073539) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[0;32mI (4074049) WEATHER_STATION: HTTP POST Status = 201[0m
+[1;31mE (4084079) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4084599) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (4084599) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (4084599) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (4089619) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (4089619) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (4089619) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4089619) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (4099649) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4100169) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (4100169) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (4100169) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (4105189) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (4105189) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (4105189) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4105189) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (4115219) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4115739) DHT: Read from DHT: Humidity: 64.0%, Temperature: 24.0°C[0m
+[0;32mI (4115739) WEATHER_STATION: Humidity: 64.0%, Temp: 24.0C[0m
+[0;32mI (4115739) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":64}[0m
+[1;31mE (4120759) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (4120759) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (4120759) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4120759) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (4130789) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (4131309) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4131309) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4131309) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m
+[1;31mE (4136329) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (4136329) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (4136329) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4136329) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (4146359) DHT: Read from DHT: Humidity: 65.0%, Temperature: 24.0°C[0m
+[0;32mI (4146359) WEATHER_STATION: Humidity: 65.0%, Temp: 24.0C[0m
+[0;32mI (4146359) WEATHER_STATION: JSON Payload: {"temperature":24,"humidity":65}[0m

@@ -1,0 +1,182 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\User\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\User\project-esp32-weather\esp32_weather\build\esp32_weather.elf C:\Users\User\project-esp32-weather\esp32_weather\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\User\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM4'
+e�: DIO
+[0;32mI (41) boot.es�ets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Sep 17 2025 14:14:50[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1e544h (124228) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002e56c vaddr=3ffb0000 size=01aach (  6828) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a5eech (679660) map[0m
+[0;32mI (366) esp_image: segment 3: paddr=000d5f14 vaddr=3ffb1aac size=02450h (  9296) load[0m
+[0;32mI (370) esp_image: segment 4: paddr=000d836c vaddr=40080000 size=17e0ch ( 97804) load[0m
+[0;32mI (408) esp_image: segment 5: paddr=000f0180 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (420) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (420) boot: Disabling RNG early entropy source...[0m
+[0;32mI (431) cpu_start: Multicore app[0m
+[0;32mI (439) cpu_start: Pro cpu start user code[0m
+[0;32mI (439) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (439) app_init: Application information:[0m
+[0;32mI (440) app_init: Project name:     esp32_weather[0m
+[0;32mI (444) app_init: App version:      1[0m
+[0;32mI (447) app_init: Compile time:     Sep 17 2025 14:14:22[0m
+[0;32mI (452) app_init: ELF file SHA256:  52659a6c9...[0m
+[0;32mI (457) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (460) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (464) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (468) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (472) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (479) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (484) heap_init: At 3FFB85C0 len 00027A40 (158 KiB): DRAM[0m
+[0;32mI (489) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (494) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (500) heap_init: At 40097E0C len 000081F4 (32 KiB): IRAM[0m
+[0;32mI (506) spi_flash: detected chip: generic[0m
+[0;32mI (509) spi_flash: flash io: dio[0m
+[0;33mW (512) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (525) main_task: Started on CPU0[0m
+[0;32mI (535) main_task: Calling app_main()[0m
+[0;32mI (545) WEATHER_STATION: ESP_WIFI_MODE_STA[0m
+[0;32mI (565) wifi:wifi driver task: 3ffc03cc, prio:23, stack:6656, core=0[0m
+[0;32mI (565) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (565) wifi:wifi certification version: v7.0[0m
+[0;32mI (565) wifi:config NVS flash: enabled[0m
+[0;32mI (565) wifi:config nano formatting: disabled[0m
+[0;32mI (575) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (575) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (585) wifi:Init management short buffer num: 32[0m
+[0;32mI (585) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (585) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (595) wifi:Init static rx buffer num: 10[0m
+[0;32mI (595) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (605) wifi_init: rx ba win: 6[0m
+[0;32mI (605) wifi_init: accept mbox: 6[0m
+[0;32mI (605) wifi_init: tcpip mbox: 32[0m
+[0;32mI (605) wifi_init: udp mbox: 6[0m
+[0;32mI (615) wifi_init: tcp mbox: 6[0m
+[0;32mI (615) wifi_init: tcp tx win: 5760[0m
+[0;32mI (615) wifi_init: tcp rx win: 5760[0m
+[0;32mI (625) wifi_init: tcp mss: 1440[0m
+[0;32mI (625) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (625) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (635) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (665) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;33mW (665) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (735) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (745) wifi:mode : sta (94:b5:55:f3:05:80)[0m
+[0;32mI (745) wifi:enable tsf[0m
+[0;32mI (745) WEATHER_STATION: wifi_init_sta finished.[0m
+[0;32mI (3165) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (3165) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (5585) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (5585) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (7995) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (7995) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (10415) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (10415) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (12825) WEATHER_STATION: retry to connect to the AP[0m
+[0;32mI (12825) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (15245) WEATHER_STATION: connect to the AP fail[0m
+[0;32mI (15245) WEATHER_STATION: Failed to connect to SSID:vivo V23 5G[0m
+[0;32mI (15245) DHT: DHT sensor initialized on GPIO 4[0m
+[0;32mI (15245) main_task: Returned from app_main()[0m
+[0;32mI (25245) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (25245) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (25245) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (25255) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (25255) esp-tls: Failed to open new connection[0m
+[1;31mE (25265) transport_base: Failed to open a new connection[0m
+[1;31mE (25265) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (25275) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (35275) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (35275) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (35275) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (35285) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (35285) esp-tls: Failed to open new connection[0m
+[1;31mE (35295) transport_base: Failed to open a new connection[0m
+[1;31mE (35295) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (35305) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (45305) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (45305) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (45305) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (45315) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (45315) esp-tls: Failed to open new connection[0m
+[1;31mE (45325) transport_base: Failed to open a new connection[0m
+[1;31mE (45325) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (45335) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (55335) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (55335) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (55335) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (55345) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (55345) esp-tls: Failed to open new connection[0m
+[1;31mE (55355) transport_base: Failed to open a new connection[0m
+[1;31mE (55355) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (55365) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (65365) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (65365) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (65365) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (65375) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (65375) esp-tls: Failed to open new connection[0m
+[1;31mE (65385) transport_base: Failed to open a new connection[0m
+[1;31mE (65385) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (65395) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (75395) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (75395) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (75395) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (75405) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (75405) esp-tls: Failed to open new connection[0m
+[1;31mE (75415) transport_base: Failed to open a new connection[0m
+[1;31mE (75415) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (75425) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (85425) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (85425) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (85425) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (85435) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (85435) esp-tls: Failed to open new connection[0m
+[1;31mE (85445) transport_base: Failed to open a new connection[0m
+[1;31mE (85445) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (85455) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (95455) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (95455) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (95455) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (95465) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (95465) esp-tls: Failed to open new connection[0m
+[1;31mE (95475) transport_base: Failed to open a new connection[0m
+[1;31mE (95475) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (95485) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (105485) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (105485) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (105485) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (105495) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (105495) esp-tls: Failed to open new connection[0m
+[1;31mE (105505) transport_base: Failed to open a new connection[0m
+[1;31mE (105505) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (105515) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (115525) DHT: Simulated read from DHT on GPIO 4: Humidity: 60.0%, Temperature: 25.0°C[0m
+[0;32mI (115525) WEATHER_STATION: Humidity: 60.0%, Temp: 25.0C[0m
+[0;32mI (115525) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":60}[0m
+[1;31mE (115535) esp-tls: couldn't get hostname for :weather-esp32.onrender.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (115535) esp-tls: Failed to open new connection[0m
+[1;31mE (115545) transport_base: Failed to open a new connection[0m
+[1;31mE (115545) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (115555) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m

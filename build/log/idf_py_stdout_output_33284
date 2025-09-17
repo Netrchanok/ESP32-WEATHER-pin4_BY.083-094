@@ -1,0 +1,118 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\User\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\User\project-esp32-weather\esp32_weather\build\esp32_weather.elf C:\Users\User\project-esp32-weather\esp32_weather\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\User\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM4'
+�      : DIO
+[0;32mI (41) bootets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Sep 17 2025 14:14:50[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef14h (126740) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef3c vaddr=3ffb0000 size=010dch (  4316) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a73bch (684988) map[0m
+[0;32mI (369) esp_image: segment 3: paddr=000d73e4 vaddr=3ffb10dc size=02e50h ( 11856) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=000da23c vaddr=40080000 size=17e0ch ( 97804) load[0m
+[0;32mI (412) esp_image: segment 5: paddr=000f2050 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (424) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (424) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: Pro cpu start user code[0m
+[0;32mI (443) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (443) app_init: Application information:[0m
+[0;32mI (443) app_init: Project name:     esp32_weather[0m
+[0;32mI (448) app_init: App version:      1[0m
+[0;32mI (451) app_init: Compile time:     Sep 17 2025 14:14:22[0m
+[0;32mI (456) app_init: ELF file SHA256:  675c2a2ae...[0m
+[0;32mI (460) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (464) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (468) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (472) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (476) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (482) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (487) heap_init: At 3FFB85F0 len 00027A10 (158 KiB): DRAM[0m
+[0;32mI (493) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (498) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (503) heap_init: At 40097E0C len 000081F4 (32 KiB): IRAM[0m
+[0;32mI (510) spi_flash: detected chip: generic[0m
+[0;32mI (512) spi_flash: flash io: dio[0m
+[0;33mW (515) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (529) main_task: Started on CPU0[0m
+[0;32mI (539) main_task: Calling app_main()[0m
+[0;32mI (559) WEATHER_STATION: ESP_WIFI_MODE_STA[0m
+[0;32mI (569) wifi:wifi driver task: 3ffc0544, prio:23, stack:6656, core=0[0m
+[0;32mI (579) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (579) wifi:wifi certification version: v7.0[0m
+[0;32mI (579) wifi:config NVS flash: enabled[0m
+[0;32mI (579) wifi:config nano formatting: disabled[0m
+[0;32mI (579) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (589) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (589) wifi:Init management short buffer num: 32[0m
+[0;32mI (599) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (599) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (609) wifi:Init static rx buffer num: 10[0m
+[0;32mI (609) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (609) wifi_init: rx ba win: 6[0m
+[0;32mI (619) wifi_init: accept mbox: 6[0m
+[0;32mI (619) wifi_init: tcpip mbox: 32[0m
+[0;32mI (619) wifi_init: udp mbox: 6[0m
+[0;32mI (629) wifi_init: tcp mbox: 6[0m
+[0;32mI (629) wifi_init: tcp tx win: 5760[0m
+[0;32mI (629) wifi_init: tcp rx win: 5760[0m
+[0;32mI (629) wifi_init: tcp mss: 1440[0m
+[0;32mI (639) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (639) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (649) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (689) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (759) wifi:mode : sta (94:b5:55:f3:05:80)[0m
+[0;32mI (769) wifi:enable tsf[0m
+[0;32mI (769) WEATHER_STATION: wifi_init_sta finished.[0m
+[0;32mI (1649) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1649) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1669) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1679) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1729) wifi:connected with Pornet, aid = 2, channel 6, BW20, bssid = fa:bf:fb:6c:59:61[0m
+[0;32mI (1729) wifi:security: WPA2-PSK, phy: bgn, rssi: -67[0m
+[0;32mI (1739) wifi:pm start, type: 1[0m
+
+[0;32mI (1739) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1759) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2809) esp_netif_handlers: sta ip: 172.20.10.6, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (2809) WEATHER_STATION: got ip:172.20.10.6[0m
+[0;32mI (2809) WEATHER_STATION: Connected to WiFi SSID:Pornet[0m
+[0;32mI (2809) DHT: DHT sensor initialized on GPIO 4[0m
+[0;32mI (2819) main_task: Returned from app_main()[0m
+[1;31mE (12829) DHT: Timeout waiting for sensor response (low)[0m
+[0;32mI (13349) DHT: Read from DHT: Humidity: 58.0%, Temperature: 26.0°C[0m
+[0;32mI (13349) WEATHER_STATION: Humidity: 58.0%, Temp: 26.0C[0m
+[0;32mI (13349) WEATHER_STATION: JSON Payload: {"temperature":26,"humidity":58}[0m
+[0;32mI (13369) wifi:<ba-add>idx:0 (ifx:0, fa:bf:fb:6c:59:61), tid:0, ssn:2, winSize:64[0m
+[1;31mE (18369) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (18369) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (18369) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (18369) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
+[1;31mE (28399) DHT: Timeout waiting for bit 39 pulse finish[0m
+[0;32mI (28919) DHT: Read from DHT: Humidity: 59.0%, Temperature: 25.0°C[0m
+[0;32mI (28919) WEATHER_STATION: Humidity: 59.0%, Temp: 25.0C[0m
+[0;32mI (28919) WEATHER_STATION: JSON Payload: {"temperature":25,"humidity":59}[0m
+[1;31mE (33939) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (33939) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (33939) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (33939) WEATHER_STATION: HTTP POST request failed: ESP_ERR_HTTP_CONNECT[0m
